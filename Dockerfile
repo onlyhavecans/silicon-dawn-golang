@@ -11,7 +11,7 @@ RUN CGO_ENABLED=0 go install -trimpath ./cmd/silicon-dawn
 
 # Final Stage
 # FROM scratch AS production
-FROM onlyhavecans.works/oci/static:latest@sha256:8dfde926b099482797e29b46da6ddaae496bcad1be76f63d718a3c7613f3d237 AS production
+FROM onlyhavecans.works/oci/static:latest@sha256:7f8dc7b7524fd10b4b855490a1837aacb4fb0be153f80e181c56902210f6a94f AS production
 EXPOSE 3200/tcp
 
 COPY --from=build /go/bin/silicon-dawn /
