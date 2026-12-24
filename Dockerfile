@@ -1,4 +1,4 @@
-FROM onlyhavecans.works/oci/golang:1.27.5@sha256:6fe2543c0b54c17b8b2f76b53fa15c6b4136bcf5bbb2f3f142546d688ca39ae8 AS build
+FROM onlyhavecans.works/oci/golang:1.27.5@sha256:187ee4553ae5186379f8d809ee20c9d2936de4d3054a5deedc189ec6128be5f2 AS build
 
 ENV GOFLAGS="-mod=vendor"
 
